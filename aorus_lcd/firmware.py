@@ -47,6 +47,9 @@ KNOWN_IMAGES = {
     "369fccb127900cd316baa8bf135197ada0ee1e2a013fa0f65a0d5b4b430facf9": {
         "version": "1.3", "size": 58612, "subsystem": (0x1458, 0x416E),
         "package": "GV-N5090AORUSM-32GD_LCD_F1.3.exe (AORUS GeForce RTX 5090 MASTER 32G)"},
+    "dfdbb0bfce3885c0d6438b6d9e07d06afd62b156dedf6b72fea92762f6d6fb9c": {
+        "version": "1.4", "size": 58328, "subsystem": (0x1458, 0x4199),
+        "package": "GV-N5090AORUSM_ICE-32GD_LCD_F1.4.exe (AORUS GeForce RTX 5090 MASTER ICE 32G)"},
 }
 
 
